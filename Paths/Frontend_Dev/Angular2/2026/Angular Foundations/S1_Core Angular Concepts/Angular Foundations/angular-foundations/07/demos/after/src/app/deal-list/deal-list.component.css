@@ -1,0 +1,63 @@
+.deal-list {
+  width: 100%;
+}
+
+.no-deals {
+  text-align: center;
+  color: #666;
+  font-size: 1rem;
+  padding: 2rem;
+}
+
+.deals {
+  display: grid;
+  gap: 1rem;
+}
+
+.deal-item {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 1.5rem;
+  background-color: #f9f9f9;
+  transition: box-shadow 0.2s ease;
+}
+
+.deal-item:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.product-name {
+  margin: 0 0 1rem 0;
+  font-size: 1.25rem;
+  color: #333;
+}
+
+.prices {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.original-price,
+.discounted-price {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+
+.label {
+  font-weight: 600;
+  color: #666;
+  font-size: 0.875rem;
+}
+
+.price {
+  font-size: 1.125rem;
+  color: #333;
+  font-weight: 500;
+}
+
+.discounted-price .price {
+  color: #28a745;
+  font-weight: 700;
+}

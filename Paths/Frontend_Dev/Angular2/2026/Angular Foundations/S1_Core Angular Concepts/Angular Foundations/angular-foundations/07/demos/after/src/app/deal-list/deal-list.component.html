@@ -1,0 +1,23 @@
+<div class="deal-list">
+  @if (products().length === 0) {
+    <p class="no-deals">No deals today</p>
+  } @else {
+    <div class="deals">
+      @for (product of products(); track product.id) {
+        <div class="deal-item">
+          <h3 class="product-name">{{ product.name }}</h3>
+          <div class="prices">
+            <span class="original-price">
+              <span class="label">Original:</span>
+              <span class="price">${{ product.price.toFixed(2) }}</span>
+            </span>
+            <span class="discounted-price">
+              <span class="label">Discounted:</span>
+              <span class="price">${{ getDiscountedPrice(product).toFixed(2) }}</span>
+            </span>
+          </div>
+        </div>
+      }
+    </div>
+  }
+</div>
