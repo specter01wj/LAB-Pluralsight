@@ -1,10 +1,7 @@
 <ul>
+  @for (product of products; track product.id) {
   <li>
-    <app-product-details>
-    </app-product-details>
+    <app-product-details [product]="product" />
   </li>
-  <li>
-    <app-product-details>
-    </app-product-details>
-  </li>
+  }
 </ul>

@@ -9,8 +9,10 @@ exports.__esModule = true;
 exports.Catalog = void 0;
 var core_1 = require("@angular/core");
 var product_details_1 = require("../product-details/product-details");
+var products_json_1 = require("../products.json");
 var Catalog = /** @class */ (function () {
     function Catalog() {
+        this.products = products_json_1["default"];
     }
     Catalog = __decorate([
         core_1.Component({
