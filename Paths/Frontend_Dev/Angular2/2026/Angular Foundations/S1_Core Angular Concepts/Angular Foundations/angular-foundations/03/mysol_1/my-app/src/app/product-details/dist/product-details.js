@@ -19,7 +19,7 @@ var ProductDetails = /** @class */ (function () {
     };
     ProductDetails.prototype.addToCart = function (event) {
         var _this = this;
-        setTimeout(function () { return _this.availableInventory.update(function (p) { return p - 1; }); }, 100);
+        setTimeout(function () { return _this.availableInventory.update(function (p) { return p - 1; }); }, 1000);
         console.log(event);
     };
     ProductDetails = __decorate([

@@ -17,7 +17,7 @@ export class ProductDetails {
   }
 
   addToCart(event: MouseEvent) {
-    setTimeout(() => this.availableInventory.update((p) => p - 1), 100);
+    setTimeout(() => this.availableInventory.update((p) => p - 1), 1000);
     console.log(event);
   }
 }
