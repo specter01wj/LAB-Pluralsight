@@ -1,1 +1,8 @@
-<p>cart works!</p>
+<h1 class="header">Your Cart</h1>
+<ul class="cart">
+  @for (product of cartItems; track product.id) {
+  <li>
+    <app-cart-item [product]="product"></app-cart-item>
+  </li>
+  }
+</ul>
